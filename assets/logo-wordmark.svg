@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" fill="none">
+  
+  <text x="0" y="50" font-family="&#39;Noto Sans KR&#39;, sans-serif" font-weight="900" font-size="40" letter-spacing="-1" fill="currentColor">서진</text>
+  <text x="86" y="50" font-family="&#39;Noto Sans KR&#39;, sans-serif" font-weight="900" font-size="40" letter-spacing="-1" fill="#C89758">공사</text>
+  <line x1="0" y1="68" x2="20" y2="68" stroke="#C89758" stroke-width="2"></line>
+  <text x="28" y="73" font-family="Inter, sans-serif" font-weight="500" font-size="11" letter-spacing="2" fill="currentColor" opacity="0.7">SEOJIN CONSTRUCTION</text>
+</svg>

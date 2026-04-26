@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .field-label { display:block; font-family:var(--font-kr); font-weight:500; font-size:13px; color:var(--fg-on-light-2); margin-bottom:6px; }
+  .field-input { width:100%; font-family:var(--font-kr); font-size:14px; padding:10px 12px; border:1px solid var(--stone-200); border-radius:6px; background:#fff; color:var(--fg-on-light-1); outline:none; transition: border-color 150ms; }
+  .field-input:focus { border-color:rgba(26,35,50,0.6); box-shadow:0 0 0 3px rgba(26,35,50,0.15); }
+  .field-input::placeholder { color:var(--stone-400); }
+  .field-help { font-size:11px; color:var(--fg-on-light-3); margin-top:4px; }
+  .field-error { font-size:11px; color:var(--danger); margin-top:4px; }
+</style>
+</head>
+<body class="card">
+  <div class="row" style="gap:14px;">
+    <div style="flex:1;">
+      <label class="field-label">성함</label>
+      <input class="field-input" placeholder="홍길동">
+      <div class="field-help">담당자가 직접 연락드립니다.</div>
+    </div>
+    <div style="flex:1;">
+      <label class="field-label">연락처 *</label>
+      <input class="field-input" value="010-" style="border-color:rgba(26,35,50,0.6);box-shadow:0 0 0 3px rgba(26,35,50,0.15);">
+      <div class="field-help">focus state</div>
+    </div>
+  </div>
+  <div style="margin-top:14px;">
+    <label class="field-label">공사 유형</label>
+    <select class="field-input">
+      <option>건축 (Architecture)</option>
+      <option>토목 (Civil Engineering)</option>
+      <option>인테리어 (Interior)</option>
+    </select>
+  </div>
+  <div style="margin-top:14px;">
+    <label class="field-label">필수 입력 *</label>
+    <input class="field-input" style="border-color:var(--danger);">
+    <div class="field-error">필수 입력 항목입니다.</div>
+  </div>
+</body></html>

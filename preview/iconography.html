@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><link rel="stylesheet" href="_card.css">
+<style>
+  .ic { width:36px; height:36px; color:var(--navy-800); display:inline-flex; align-items:center; justify-content:center; }
+  .ic svg { width:24px; height:24px; }
+  .ic-tile { display:flex; flex-direction:column; align-items:center; gap:6px; }
+  .ic-label { font-family:var(--font-mono); font-size:9px; color:var(--fg-on-light-3); }
+</style>
+</head>
+<body class="card">
+  <div class="row" style="gap:0;justify-content:space-around;">
+    <div class="ic-tile"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 18h18v-2c0-4.4-3.6-8-8-8h-2c-4.4 0-8 3.6-8 8v2z"/><path d="M10 8V4h4v4"/><line x1="3" y1="18" x2="21" y2="18"/></svg></div><span class="ic-label">hardhat</span></div>
+    <div class="ic-tile"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18"/><line x1="3" y1="8" x2="21" y2="8"/><line x1="8" y1="8" x2="8" y2="21"/><line x1="14" y1="8" x2="14" y2="14"/><line x1="14" y1="14" x2="21" y2="14"/></svg></div><span class="ic-label">blueprint</span></div>
+    <div class="ic-tile"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="6" y1="3" x2="6" y2="21"/><line x1="6" y1="3" x2="21" y2="3"/><line x1="6" y1="6" x2="18" y2="3"/><line x1="18" y1="3" x2="18" y2="8"/><rect x="15" y="8" width="6" height="4"/></svg></div><span class="ic-label">crane</span></div>
+    <div class="ic-tile"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="3" width="16" height="18"/><line x1="8" y1="7" x2="10" y2="7"/><line x1="14" y1="7" x2="16" y2="7"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><rect x="10" y="18" width="4" height="3"/></svg></div><span class="ic-label">building</span></div>
+    <div class="ic-tile"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/><line x1="7" y1="3" x2="7" y2="21"/><line x1="13" y1="3" x2="13" y2="21"/><line x1="19" y1="3" x2="19" y2="21"/></svg></div><span class="ic-label">rebar</span></div>
+    <div class="ic-tile"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 3h10l4 4v14H5z"/><polyline points="15 3 15 7 19 7"/><line x1="9" y1="12" x2="15" y2="12"/><line x1="9" y1="16" x2="15" y2="16"/></svg></div><span class="ic-label">contract</span></div>
+  </div>
+  <div style="margin-top:14px;text-align:center;font-family:var(--font-mono);font-size:10px;color:var(--fg-on-light-3);">
+    24px grid · 1.5px stroke · square caps · no fills · custom + Lucide CDN fallback
+  </div>
+</body></html>
